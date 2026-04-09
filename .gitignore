@@ -1,0 +1,13 @@
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+*.db
+.env
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+.DS_Store
